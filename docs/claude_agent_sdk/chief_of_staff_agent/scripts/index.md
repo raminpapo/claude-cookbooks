@@ -1,0 +1,18 @@
+# Index: claude_agent_sdk/chief_of_staff_agent/scripts
+
+## Overview
+
+This folder is part of the repository structure.
+
+**Location:** `claude_agent_sdk/chief_of_staff_agent/scripts`
+
+## Contents
+
+### Documentation Files
+
+- [decision_matrix.py](./decision_matrix.py_docs.md)
+- [financial_forecast.py](./financial_forecast.py_docs.md)
+- [hiring_impact.py](./hiring_impact.py_docs.md)
+- [simple_calculation.py](./simple_calculation.py_docs.md)
+- [talent_scorer.py](./talent_scorer.py_docs.md)
+

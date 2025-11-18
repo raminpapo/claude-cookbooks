@@ -1,0 +1,8 @@
+# Keyword Index: images/best_practices
+
+## Merged Keywords (A-Z)
+
+This index contains all keywords extracted from files in this folder and its subfolders.
+
+No keywords found in this folder.
+

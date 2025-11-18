@@ -1,0 +1,26 @@
+# Index: images/best_practices
+
+## Overview
+
+This folder is part of the repository structure.
+
+**Location:** `images/best_practices`
+
+## Contents
+
+### Documentation Files
+
+- [100.png](./100.png_docs.md)
+- [140.png](./140.png_docs.md)
+- [70.png](./70.png_docs.md)
+- [chinos.png](./chinos.png_docs.md)
+- [circle.png](./circle.png_docs.md)
+- [labeled_circle.png](./labeled_circle.png_docs.md)
+- [nine_dogs.jpg](./nine_dogs.jpg_docs.md)
+- [officer.png](./officer.png_docs.md)
+- [officer_example.png](./officer_example.png_docs.md)
+- [receipt1.png](./receipt1.png_docs.md)
+- [receipt2.png](./receipt2.png_docs.md)
+- [table.png](./table.png_docs.md)
+- [wrinkle.png](./wrinkle.png_docs.md)
+
